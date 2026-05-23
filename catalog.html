@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.min.css?_v=20260523080433">
+  <!-- <link rel="icon" type="image/x-icon" href="img/favicons/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png"> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap&_v=20260523080433" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/favicons/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="img/favicons/favicon.svg">
+  <link rel="shortcut icon" href="img/favicons/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="&#x420;&#x435;&#x433;&#x438;&#x43E;&#x43D;&#x41C;&#x435;&#x442;&#x430;&#x43B;&#x43B;">
+  <!-- <link rel="manifest" href="img/favicons/site.webmanifest" /> -->
+
+  <title>Регион Металл | Каталог</title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header">
+  <div class="header__container">
+    <div class="header__body">
+      <a class="header__logo" href="#">
+        <img src="img/logo.svg" alt="&#x41B;&#x43E;&#x433;&#x43E;&#x442;&#x438;&#x43F;" loading="lazy">
+      </a>
+      <div class="header__inner">
+        <form class="header__search search-block" action="#">
+          <input class="search-block__input input-reset" type="search" placeholder="&#x41F;&#x43E;&#x438;&#x441;&#x43A; &#x43F;&#x43E; &#x441;&#x430;&#x439;&#x442;&#x443;">
+          <button type="submit" class="search-block__button btn-reset">
+            <span>
+              <svg width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M9.58329 2.29167C5.55622 2.29167 2.29163 5.55626 2.29163 9.58334C2.29163 13.6104 5.55622 16.875 9.58329 16.875C13.6104 16.875 16.875 13.6104 16.875 9.58334C16.875 5.55626 13.6104 2.29167 9.58329 2.29167ZM1.04163 9.58334C1.04163 4.86591 4.86586 1.04167 9.58329 1.04167C14.3007 1.04167 18.125 4.86591 18.125 9.58334C18.125 11.7171 17.3426 13.6681 16.049 15.1652L18.7752 17.8914C19.0193 18.1355 19.0193 18.5312 18.7752 18.7753C18.5312 19.0194 18.1354 19.0194 17.8913 18.7753L15.1651 16.0491C13.6681 17.3426 11.7171 18.125 9.58329 18.125C4.86586 18.125 1.04163 14.3008 1.04163 9.58334Z" fill="currentColor"/>
+              </svg>
+            </span>
+            Поиск
+          </button>
+        </form>
+        <a class="header__catalog catalog-link" href="#">
+          <span>
+            <svg width="22" height="18" viewbox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M10.75 1.5C9.68959 1.5 8.84067 1.82796 6.81584 2.63789L4.00737 3.76128C2.99694 4.16545 2.29677 4.44659 1.84295 4.68451C1.7986 4.70776 1.75863 4.72959 1.72267 4.75C1.75863 4.77041 1.7986 4.79224 1.84295 4.81549C2.29677 5.05341 2.99694 5.33455 4.00737 5.73872L6.81584 6.86211C8.84067 7.67204 9.68959 8 10.75 8C11.8104 8 12.6593 7.67204 14.6842 6.86211L17.4926 5.73872C18.5031 5.33455 19.2032 5.05341 19.6571 4.81549C19.7014 4.79224 19.7414 4.77041 19.7773 4.75C19.7414 4.72959 19.7014 4.70776 19.6571 4.68451C19.2032 4.44659 18.5031 4.16545 17.4926 3.76128L14.6842 2.63789C12.6593 1.82796 11.8104 1.5 10.75 1.5ZM6.37442 1.1989C8.25121 0.447958 9.37077 0 10.75 0C12.1292 0 13.2488 0.447957 15.1256 1.1989C15.1638 1.2142 15.2024 1.22962 15.2412 1.24517L18.0951 2.3867C19.0496 2.76851 19.8228 3.07776 20.3535 3.35601C20.6221 3.49683 20.8823 3.65648 21.083 3.84894C21.2892 4.04668 21.5 4.34658 21.5 4.75C21.5 5.15342 21.2892 5.45332 21.083 5.65106C20.8823 5.84352 20.6221 6.00317 20.3535 6.14399C19.8228 6.42223 19.0496 6.73148 18.0951 7.1133L15.2412 8.25483C15.2024 8.27038 15.1638 8.2858 15.1256 8.30111C13.2488 9.05204 12.1292 9.5 10.75 9.5C9.37077 9.5 8.25121 9.05204 6.37443 8.3011C6.33619 8.2858 6.29763 8.27038 6.25875 8.25483L3.40495 7.1133C2.45036 6.73149 1.67721 6.42224 1.14647 6.14399C0.877865 6.00317 0.617654 5.84352 0.417007 5.65106C0.210848 5.45332 0 5.15342 0 4.75C0 4.34658 0.210848 4.04668 0.417007 3.84894C0.617654 3.65648 0.877864 3.49683 1.14647 3.35601C1.67721 3.07776 2.45037 2.76851 3.40496 2.38669L6.25875 1.24517C6.29763 1.22962 6.33618 1.2142 6.37442 1.1989ZM1.24896 8.19005L1.25261 8.19324C1.25702 8.19705 1.26522 8.20409 1.27722 8.21411C1.30123 8.23415 1.34042 8.26613 1.39479 8.30814C1.50354 8.39218 1.67289 8.5163 1.9028 8.6654C2.36265 8.96363 3.06419 9.36145 4.00737 9.73872L6.81584 10.8621C8.84067 11.672 9.68959 12 10.75 12C11.8104 12 12.6593 11.672 14.6842 10.8621L17.4926 9.73872C18.4358 9.36145 19.1374 8.96363 19.5972 8.6654C19.8271 8.5163 19.9965 8.39218 20.1052 8.30814C20.1596 8.26613 20.1988 8.23415 20.2228 8.21411C20.2348 8.20409 20.243 8.19705 20.2474 8.19324L20.2495 8.19145C20.25 8.19101 20.2506 8.19046 20.2511 8.19002C20.5595 7.91523 21.0323 7.94148 21.3083 8.24919C21.5849 8.55752 21.5591 9.03169 21.2508 9.30829L20.75 8.75C21.2508 9.30829 21.251 9.30814 21.2508 9.30829L21.2494 9.30953L21.2477 9.31109L21.243 9.31519L21.2293 9.32715C21.2182 9.33678 21.2032 9.34965 21.1841 9.36554C21.1461 9.39731 21.0922 9.44113 21.0224 9.49503C20.8829 9.60283 20.6799 9.75104 20.4134 9.92391C19.8803 10.2696 19.0924 10.7144 18.0497 11.1314L15.2412 12.2548C15.2024 12.2704 15.1638 12.2858 15.1256 12.3011C13.2488 13.052 12.1292 13.5 10.75 13.5C9.37077 13.5 8.25121 13.052 6.37443 12.3011C6.33619 12.2858 6.29763 12.2704 6.25875 12.2548L3.45029 11.1314C2.40759 10.7144 1.61971 10.2696 1.08662 9.92391C0.820055 9.75104 0.617052 9.60283 0.477567 9.49503C0.407816 9.44113 0.353918 9.39731 0.315866 9.36554C0.296838 9.34965 0.281769 9.33678 0.270657 9.32715L0.256955 9.31519L0.252329 9.31109L0.250572 9.30953L0.249497 9.30857C0.249339 9.30842 0.249185 9.30829 0.75 8.75L0.249497 9.30857C-0.0588365 9.03197 -0.0848795 8.55752 0.191713 8.24919C0.467751 7.94147 0.940581 7.91523 1.24896 8.19005ZM20.2496 12.1914C20.2501 12.1909 20.2506 12.1905 20.2511 12.19C20.5595 11.9152 21.0323 11.9415 21.3083 12.2492C21.5849 12.5575 21.5591 13.0317 21.2508 13.3083L20.75 12.75C21.2508 13.3083 21.251 13.3081 21.2508 13.3083L21.2494 13.3095L21.2477 13.3111L21.243 13.3152L21.2293 13.3272C21.2182 13.3368 21.2032 13.3497 21.1841 13.3655C21.1461 13.3973 21.0922 13.4411 21.0224 13.495C20.8829 13.6028 20.6799 13.751 20.4134 13.9239C19.8803 14.2696 19.0924 14.7144 18.0497 15.1314L15.2412 16.2548C15.2024 16.2704 15.1638 16.2858 15.1256 16.3011C13.2488 17.052 12.1292 17.5 10.75 17.5C9.37077 17.5 8.25121 17.052 6.37443 16.3011C6.33619 16.2858 6.29763 16.2704 6.25875 16.2548L3.45029 15.1314C2.40759 14.7144 1.61971 14.2696 1.08662 13.9239C0.820055 13.751 0.617052 13.6028 0.477567 13.495C0.407816 13.4411 0.353918 13.3973 0.315866 13.3655C0.296838 13.3497 0.281769 13.3368 0.270657 13.3272L0.256955 13.3152L0.252329 13.3111L0.250572 13.3095L0.249497 13.3086C0.249339 13.3084 0.249185 13.3083 0.75 12.75L0.249497 13.3086C-0.0588365 13.032 -0.0848795 12.5575 0.191713 12.2492C0.467736 11.9415 0.940531 11.9152 1.24891 12.19C1.24871 12.1898 1.24911 12.1902 1.24891 12.19C1.2491 12.1902 1.24987 12.1909 1.25006 12.191C1.24991 12.1909 1.25022 12.1912 1.25006 12.191L1.25261 12.1932C1.25702 12.1971 1.26522 12.2041 1.27722 12.2141C1.30123 12.2342 1.34042 12.2661 1.39479 12.3081C1.50354 12.3922 1.67289 12.5163 1.9028 12.6654C2.36265 12.9636 3.06419 13.3614 4.00737 13.7387L6.81584 14.8621C8.84067 15.672 9.68959 16 10.75 16C11.8104 16 12.6593 15.672 14.6842 14.8621L17.4926 13.7387C18.4358 13.3614 19.1374 12.9636 19.5972 12.6654C19.8271 12.5163 19.9965 12.3922 20.1052 12.3081C20.1596 12.2661 20.1988 12.2342 20.2228 12.2141C20.2348 12.2041 20.243 12.1971 20.2474 12.1932L20.2496 12.1914Z" fill="currentColor"/>
+            </svg>
+          </span>
+          Каталог товаров
+        </a>
+        <div class="header__menu menu">
+          <nav class="menu__body">
+            <ul class="menu__list list-reset">
+              <li class="menu__item"><a class="menu__link" href="#">О компании</a></li>
+              <li class="menu__item"><a class="menu__link" href="#">Доставка</a></li>
+              <li class="menu__item"><a class="menu__link" href="#">Клиентам</a></li>
+              <li class="menu__item"><a class="menu__link" href="#">Контакты</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="header__contacts contacts-block">
+          <ul class="contacts-block__list list-reset">
+            <li class="contacts-block__item">
+              <div class="contacts-block__icon">
+                <img src="img/icons/mail.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x43F;&#x43E;&#x447;&#x442;&#x44B;" loading="lazy">
+              </div>
+              <div class="contacts-block__wrapper">
+                <a class="contacts-block__value" href="mailto:Region@metall.ru">Region@metall.ru</a>
+                <div class="contacts-block__label">Скоприовать почту</div>
+              </div>
+            </li>
+            <li class="contacts-block__item">
+              <div class="contacts-block__icon">
+                <img src="img/icons/phone.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x442;&#x435;&#x43B;&#x435;&#x444;&#x43E;&#x43D;&#x430;" loading="lazy">
+              </div>
+              <div class="contacts-block__wrapper">
+                <a class="contacts-block__value" href="tel:89248193000">8 (924) 819-30-00</a>
+                <div class="contacts-block__label">Есть вопросы? Звоните!</div>
+              </div>
+            </li>
+            <li class="contacts-block__item">
+              <div class="contacts-block__icon">
+                <img src="img/icons/phone.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x442;&#x435;&#x43B;&#x435;&#x444;&#x43E;&#x43D;&#x430;" loading="lazy">
+              </div>
+              <div class="contacts-block__wrapper">
+                <a class="contacts-block__value" href="tel:89248194000">8 (924) 819-40-00</a>
+                <div class="contacts-block__label">Звонок бесплатно</div>
+              </div>
+            </li>
+            <li class="contacts-block__item">
+              <div class="contacts-block__icon">
+                <img src="img/icons/user.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x43F;&#x43E;&#x43B;&#x44C;&#x437;&#x43E;&#x432;&#x430;&#x442;&#x435;&#x43B;&#x44F;" loading="lazy">
+              </div>
+              <div class="contacts-block__wrapper">
+                <a class="contacts-block__value">Вход</a>
+                <a class="contacts-block__label" href="#">Регистрация</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <a class="header__cart cart-header" href="#">
+        <div class="cart-header__wrapper">
+          <div class="cart-header__icon">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9.37469 8.26053C9.78308 8.19135 10.1702 8.46633 10.2394 8.87473L10.7676 11.9926C10.8368 12.401 10.5618 12.7881 10.1534 12.8573C9.74503 12.9265 9.35787 12.6515 9.28868 12.2431L8.7605 9.12527C8.69131 8.71688 8.96629 8.32972 9.37469 8.26053Z" fill="currentColor"/>
+              <path d="M14.7888 8.87473C14.858 8.46633 15.2452 8.19135 15.6536 8.26053C16.0619 8.32972 16.3369 8.71688 16.2677 9.12527L15.7396 12.2431C15.6704 12.6515 15.2832 12.9265 14.8748 12.8573C14.4664 12.7881 14.1914 12.401 14.2606 11.9926L14.7888 8.87473Z" fill="currentColor"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M2.24872 2.29245C1.85795 2.15507 1.4298 2.36047 1.29242 2.75124C1.15503 3.14201 1.36044 3.57016 1.7512 3.70754L2.01241 3.79938C2.68002 4.0341 3.11877 4.18965 3.44162 4.34805C3.74484 4.49684 3.87851 4.61727 3.96657 4.74613C4.05683 4.87822 4.12653 5.05964 4.16587 5.42299C4.20702 5.80319 4.20804 6.29841 4.20804 7.03836V9.76C4.20804 11.2125 4.22167 12.2599 4.35872 13.0601C4.50505 13.9144 4.79718 14.5261 5.34341 15.1022C5.93727 15.7286 6.69008 16.0012 7.58632 16.1283C8.44455 16.25 9.5344 16.25 10.8801 16.25L16.2858 16.25C17.0275 16.25 17.6516 16.25 18.1565 16.1882C18.6923 16.1227 19.1809 15.9794 19.6074 15.6318C20.0339 15.2842 20.2729 14.8346 20.4452 14.3232C20.6077 13.8411 20.7336 13.2299 20.8833 12.5035L21.3923 10.0342L21.3932 10.0296L21.4037 9.97727C21.5683 9.15238 21.7069 8.45849 21.7413 7.90038C21.7775 7.31418 21.7108 6.73617 21.3289 6.23978C21.094 5.93435 20.7636 5.76145 20.4631 5.65587C20.1566 5.54817 19.8101 5.48587 19.4603 5.44678C18.7733 5.36997 17.9386 5.36999 17.12 5.37L5.66784 5.37C5.66456 5.33325 5.661 5.2971 5.65715 5.26157C5.60342 4.76519 5.48701 4.31247 5.20503 3.89983C4.92085 3.48397 4.543 3.21763 4.10237 3.00143C3.69028 2.79923 3.16665 2.61515 2.55012 2.39842L2.24872 2.29245ZM5.70803 6.87H17.0888C17.9452 6.87 18.6989 6.871 19.2937 6.93749C19.5892 6.97053 19.8104 7.01643 19.9659 7.07104C20.0929 7.11568 20.1359 7.15214 20.1421 7.15741C20.2034 7.23882 20.2702 7.38651 20.2442 7.80797C20.2168 8.25154 20.1003 8.84379 19.9227 9.73373L19.9222 9.73595L19.4234 12.1561C19.2621 12.9389 19.1535 13.4593 19.0238 13.8442C18.9006 14.2095 18.785 14.367 18.6598 14.469C18.5346 14.571 18.357 14.6525 17.9743 14.6994C17.5712 14.7487 17.0396 14.75 16.2403 14.75H10.9374C9.52065 14.75 8.53759 14.7482 7.79692 14.6432C7.08211 14.5418 6.70448 14.3576 6.43194 14.0702C6.11178 13.7325 5.93909 13.4018 5.83719 12.8069C5.72603 12.1578 5.70804 11.249 5.70804 9.76L5.70803 6.87Z" fill="currentColor"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M7.49996 21.75C6.25732 21.75 5.24996 20.7426 5.24996 19.5C5.24996 18.2574 6.25732 17.25 7.49996 17.25C8.7426 17.25 9.74996 18.2574 9.74996 19.5C9.74996 20.7426 8.7426 21.75 7.49996 21.75ZM6.74996 19.5C6.74996 19.9142 7.08575 20.25 7.49996 20.25C7.91417 20.25 8.24996 19.9142 8.24996 19.5C8.24996 19.0858 7.91417 18.75 7.49996 18.75C7.08575 18.75 6.74996 19.0858 6.74996 19.5Z" fill="currentColor"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M16.5 21.7501C15.2573 21.7501 14.25 20.7427 14.25 19.5001C14.25 18.2574 15.2573 17.2501 16.5 17.2501C17.7426 17.2501 18.75 18.2574 18.75 19.5001C18.75 20.7427 17.7426 21.7501 16.5 21.7501ZM15.75 19.5001C15.75 19.9143 16.0857 20.2501 16.5 20.2501C16.9142 20.2501 17.25 19.9143 17.25 19.5001C17.25 19.0859 16.9142 18.7501 16.5 18.7501C16.0857 18.7501 15.75 19.0859 15.75 19.5001Z" fill="currentColor"/>
+            </svg>
+          </div>
+          <span class="cart-header__count">12</span>
+        </div>
+        <div class="cart-header__body">
+          <div class="cart-header__title">Корзина</div>
+          <div class="cart-header__label">Добавлено <span>12</span> товаров</div>
+        </div>
+      </a>
+      <button type="button" class="header__icon-menu icon-menu btn-reset" aria-label="&#x41E;&#x442;&#x43A;&#x440;&#x44B;&#x442;&#x44C; &#x43C;&#x435;&#x43D;&#x44E;"><span></span></button>
+    </div>
+  </div>
+</header>
+    <main class="page">
+      <div class="page__breadcrumbs breadcrumbs">
+        <div class="breadcrumbs__container">
+          <ol class="breadcrumbs__list list-reset">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="#">Главная</a></li>
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link">Каталог товаров</a></li>
+          </ol>
+        </div>
+      </div>
+      <section class="page__catalog catalog">
+        <div class="catalog__container">
+          <h2 class="catalog__title">Каталог товаров</h2>
+          <div class="catalog__body">
+            <ul class="catalog__list list-reset">
+              <li class="catalog__item">
+                <article class="item-catalog">
+                  <div class="item-catalog__wrapper">
+                    <div class="item-catalog__preview">
+                      <picture>
+  <source srcset="img/catalog/01.avif 1x, img/catalog/01_2x.avif 2x, img/catalog/01_3x.avif 3x" type="image/avif">
+  <source srcset="img/catalog/01.webp 1x, img/catalog/01_2x.webp 2x, img/catalog/01_3x.webp 3x" type="image/webp">
+  <img src="img/catalog/01.jpg" srcset="img/catalog/01.jpg 1x, img/catalog/01_2x.jpg 2x, img/catalog/01_3x.jpg 3x" alt loading="lazy">
+</picture>
+                    </div>
+                    <div class="item-catalog__body">
+                      <h3 class="item-catalog__title">Металлопрокат</h3>
+                      <a class="item-catalog__link" href="#">
+                        <span class="item-catalog__icon">
+                          <svg width="5" height="11" viewbox="0 0 5 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0.174613 0.120381C0.384276 -0.0593303 0.699926 -0.0350496 0.879637 0.174613L4.87964 4.84128C5.04013 5.02853 5.04013 5.30483 4.87964 5.49207L0.879637 10.1587C0.699926 10.3684 0.384276 10.3927 0.174613 10.213C-0.0350496 10.0333 -0.0593303 9.71761 0.120381 9.50795L3.84147 5.16668L0.120381 0.825405C-0.0593303 0.615742 -0.0350496 0.300092 0.174613 0.120381Z" fill="currentColor"/>
+                          </svg>
+                        </span>
+                        <span class="item-catalog__link-value">
+                          Перейти в раздел
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="item-catalog__info info-item-catalog">
+                    <div class="info-item-catalog__items">
+                      <h4 class="info-item-catalog__title">Араматуры</h4>
+                      <ul>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">1SN</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">1SN-K</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">1SC</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">2SN</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">2SC</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">2SN-K</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">4SP</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">4SH</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">R13</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">R15</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">R17</a>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="info-item-catalog__items">
+                      <h4 class="info-item-catalog__title">Круг</h4>
+                      <ul>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Морозостойкие</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Высокотемпературные</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Химостойкие</a>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="info-item-catalog__items">
+                      <h4 class="info-item-catalog__title">Защита РВД</h4>
+                      <ul>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Защитная пластиковая пружина</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Пружины металлические</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Термостойкая оплетка</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li class="catalog__item">
+                <article class="item-catalog">
+                  <div class="item-catalog__wrapper">
+                    <div class="item-catalog__preview">
+                      <picture>
+  <source srcset="img/catalog/02.avif 1x, img/catalog/02_2x.avif 2x, img/catalog/02_3x.avif 3x" type="image/avif">
+  <source srcset="img/catalog/02.webp 1x, img/catalog/02_2x.webp 2x, img/catalog/02_3x.webp 3x" type="image/webp">
+  <img src="img/catalog/02.jpg" srcset="img/catalog/02.jpg 1x, img/catalog/02_2x.jpg 2x, img/catalog/02_3x.jpg 3x" alt loading="lazy">
+</picture>
+                    </div>
+                    <div class="item-catalog__body">
+                      <h3 class="item-catalog__title">Стальная труба</h3>
+                      <a class="item-catalog__link" href="#">
+                        <span class="item-catalog__icon">
+                          <svg width="5" height="11" viewbox="0 0 5 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0.174613 0.120381C0.384276 -0.0593303 0.699926 -0.0350496 0.879637 0.174613L4.87964 4.84128C5.04013 5.02853 5.04013 5.30483 4.87964 5.49207L0.879637 10.1587C0.699926 10.3684 0.384276 10.3927 0.174613 10.213C-0.0350496 10.0333 -0.0593303 9.71761 0.120381 9.50795L3.84147 5.16668L0.120381 0.825405C-0.0593303 0.615742 -0.0350496 0.300092 0.174613 0.120381Z" fill="currentColor"/>
+                          </svg>
+                        </span>
+                        <span class="item-catalog__link-value">
+                          Перейти в раздел
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="item-catalog__info info-item-catalog">
+                    <div class="info-item-catalog__items">
+                      <h4 class="info-item-catalog__title">Араматуры</h4>
+                      <ul>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">1SN</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">1SN-K</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">1SC</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">2SN</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">2SC</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">2SN-K</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">4SP</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">4SH</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">R13</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">R15</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">R17</a>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="info-item-catalog__items">
+                      <h4 class="info-item-catalog__title">Круг</h4>
+                      <ul>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Морозостойкие</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Высокотемпературные</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Химостойкие</a>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="info-item-catalog__items">
+                      <h4 class="info-item-catalog__title">Защита РВД</h4>
+                      <ul>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Защитная пластиковая пружина</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Пружины металлические</a>
+                        </li>
+                        <li>
+                          <a class="info-item-catalog__category" href="#">Термостойкая оплетка</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li class="catalog__item">
+                <article class="item-catalog">
+                  <div class="item-catalog__wrapper">
+                    <div class="item-catalog__preview">
+                      <picture>
+  <source srcset="img/catalog/03.avif 1x, img/catalog/03_2x.avif 2x, img/catalog/03_3x.avif 3x" type="image/avif">
+  <source srcset="img/catalog/03.webp 1x, img/catalog/03_2x.webp 2x, img/catalog/03_3x.webp 3x" type="image/webp">
+  <img src="img/catalog/03.jpg" srcset="img/catalog/03.jpg 1x, img/catalog/03_2x.jpg 2x, img/catalog/03_3x.jpg 3x" alt loading="lazy">
+</picture>
+                    </div>
+                    <div class="item-catalog__body">
+                      <h3 class="item-catalog__title">Цемент</h3>
+                      <a class="item-catalog__link" href="#">
+                        <span class="item-catalog__icon">
+                          <svg width="5" height="11" viewbox="0 0 5 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0.174613 0.120381C0.384276 -0.0593303 0.699926 -0.0350496 0.879637 0.174613L4.87964 4.84128C5.04013 5.02853 5.04013 5.30483 4.87964 5.49207L0.879637 10.1587C0.699926 10.3684 0.384276 10.3927 0.174613 10.213C-0.0350496 10.0333 -0.0593303 9.71761 0.120381 9.50795L3.84147 5.16668L0.120381 0.825405C-0.0593303 0.615742 -0.0350496 0.300092 0.174613 0.120381Z" fill="currentColor"/>
+                          </svg>
+                        </span>
+                        <span class="item-catalog__link-value">
+                          Перейти в раздел
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li class="catalog__item">
+                <article class="item-catalog">
+                  <div class="item-catalog__wrapper">
+                    <div class="item-catalog__preview">
+                      <picture>
+  <source srcset="img/catalog/04.avif 1x, img/catalog/04_2x.avif 2x, img/catalog/04_3x.avif 3x" type="image/avif">
+  <source srcset="img/catalog/04.webp 1x, img/catalog/04_2x.webp 2x, img/catalog/04_3x.webp 3x" type="image/webp">
+  <img src="img/catalog/04.jpg" srcset="img/catalog/04.jpg 1x, img/catalog/04_2x.jpg 2x, img/catalog/04_3x.jpg 3x" alt loading="lazy">
+</picture>
+                    </div>
+                    <div class="item-catalog__body">
+                      <h3 class="item-catalog__title">Строительные материалы</h3>
+                      <a class="item-catalog__link" href="#">
+                        <span class="item-catalog__icon">
+                          <svg width="5" height="11" viewbox="0 0 5 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0.174613 0.120381C0.384276 -0.0593303 0.699926 -0.0350496 0.879637 0.174613L4.87964 4.84128C5.04013 5.02853 5.04013 5.30483 4.87964 5.49207L0.879637 10.1587C0.699926 10.3684 0.384276 10.3927 0.174613 10.213C-0.0350496 10.0333 -0.0593303 9.71761 0.120381 9.50795L3.84147 5.16668L0.120381 0.825405C-0.0593303 0.615742 -0.0350496 0.300092 0.174613 0.120381Z" fill="currentColor"/>
+                          </svg>
+                        </span>
+                        <span class="item-catalog__link-value">
+                          Перейти в раздел
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li class="catalog__item">
+                <article class="item-catalog">
+                  <div class="item-catalog__wrapper">
+                    <div class="item-catalog__preview">
+                      <picture>
+  <source srcset="img/catalog/05.avif 1x, img/catalog/05_2x.avif 2x, img/catalog/05_3x.avif 3x" type="image/avif">
+  <source srcset="img/catalog/05.webp 1x, img/catalog/05_2x.webp 2x, img/catalog/05_3x.webp 3x" type="image/webp">
+  <img src="img/catalog/05.jpg" srcset="img/catalog/05.jpg 1x, img/catalog/05_2x.jpg 2x, img/catalog/05_3x.jpg 3x" alt loading="lazy">
+</picture>
+                    </div>
+                    <div class="item-catalog__body">
+                      <h3 class="item-catalog__title">Проволока, метизы</h3>
+                      <a class="item-catalog__link" href="#">
+                        <span class="item-catalog__icon">
+                          <svg width="5" height="11" viewbox="0 0 5 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0.174613 0.120381C0.384276 -0.0593303 0.699926 -0.0350496 0.879637 0.174613L4.87964 4.84128C5.04013 5.02853 5.04013 5.30483 4.87964 5.49207L0.879637 10.1587C0.699926 10.3684 0.384276 10.3927 0.174613 10.213C-0.0350496 10.0333 -0.0593303 9.71761 0.120381 9.50795L3.84147 5.16668L0.120381 0.825405C-0.0593303 0.615742 -0.0350496 0.300092 0.174613 0.120381Z" fill="currentColor"/>
+                          </svg>
+                        </span>
+                        <span class="item-catalog__link-value">
+                          Перейти в раздел
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+  <div class="footer__container">
+    <div class="footer__main">
+      <a class="footer__logo" href="#">
+        <img src="img/logo.svg" alt="&#x41B;&#x43E;&#x433;&#x43E;&#x442;&#x438;&#x43F;" loading="lazy">
+      </a>
+      <div class="footer__contacts contacts-block">
+        <ul class="contacts-block__list list-reset">
+          <li class="contacts-block__item">
+            <div class="contacts-block__icon">
+              <img src="img/icons/location.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x43F;&#x43E;&#x447;&#x442;&#x44B;" loading="lazy">
+            </div>
+            <div class="contacts-block__wrapper">
+              <a class="contacts-block__value">Санкт-Петербург ул. Гайдара, 13А</a>
+            </div>
+          </li>
+          <li class="contacts-block__item">
+            <div class="contacts-block__icon">
+              <img src="img/icons/mail.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x43F;&#x43E;&#x447;&#x442;&#x44B;" loading="lazy">
+            </div>
+            <div class="contacts-block__wrapper">
+              <a class="contacts-block__value" href="mailto:Region@metall.ru">Region@metall.ru</a>
+              <div class="contacts-block__label">Скоприовать почту</div>
+            </div>
+          </li>
+          <li class="contacts-block__item">
+            <div class="contacts-block__icon">
+              <img src="img/icons/phone.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x442;&#x435;&#x43B;&#x435;&#x444;&#x43E;&#x43D;&#x430;" loading="lazy">
+            </div>
+            <div class="contacts-block__wrapper">
+              <a class="contacts-block__value" href="tel:89248193000">8 (924) 819-30-00</a>
+              <div class="contacts-block__label">Есть вопросы? Звоните!</div>
+            </div>
+          </li>
+          <li class="contacts-block__item">
+            <div class="contacts-block__icon">
+              <img src="img/icons/phone.svg" alt="&#x418;&#x43A;&#x43E;&#x43D;&#x43A;&#x430; &#x442;&#x435;&#x43B;&#x435;&#x444;&#x43E;&#x43D;&#x430;" loading="lazy">
+            </div>
+            <div class="contacts-block__wrapper">
+              <a class="contacts-block__value" href="tel:89248194000">8 (924) 819-40-00</a>
+              <div class="contacts-block__label">Звонок бесплатно</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <a class="footer__catalog catalog-link" href="#">
+        <span>
+          <svg width="22" height="18" viewbox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M10.75 1.5C9.68959 1.5 8.84067 1.82796 6.81584 2.63789L4.00737 3.76128C2.99694 4.16545 2.29677 4.44659 1.84295 4.68451C1.7986 4.70776 1.75863 4.72959 1.72267 4.75C1.75863 4.77041 1.7986 4.79224 1.84295 4.81549C2.29677 5.05341 2.99694 5.33455 4.00737 5.73872L6.81584 6.86211C8.84067 7.67204 9.68959 8 10.75 8C11.8104 8 12.6593 7.67204 14.6842 6.86211L17.4926 5.73872C18.5031 5.33455 19.2032 5.05341 19.6571 4.81549C19.7014 4.79224 19.7414 4.77041 19.7773 4.75C19.7414 4.72959 19.7014 4.70776 19.6571 4.68451C19.2032 4.44659 18.5031 4.16545 17.4926 3.76128L14.6842 2.63789C12.6593 1.82796 11.8104 1.5 10.75 1.5ZM6.37442 1.1989C8.25121 0.447958 9.37077 0 10.75 0C12.1292 0 13.2488 0.447957 15.1256 1.1989C15.1638 1.2142 15.2024 1.22962 15.2412 1.24517L18.0951 2.3867C19.0496 2.76851 19.8228 3.07776 20.3535 3.35601C20.6221 3.49683 20.8823 3.65648 21.083 3.84894C21.2892 4.04668 21.5 4.34658 21.5 4.75C21.5 5.15342 21.2892 5.45332 21.083 5.65106C20.8823 5.84352 20.6221 6.00317 20.3535 6.14399C19.8228 6.42223 19.0496 6.73148 18.0951 7.1133L15.2412 8.25483C15.2024 8.27038 15.1638 8.2858 15.1256 8.30111C13.2488 9.05204 12.1292 9.5 10.75 9.5C9.37077 9.5 8.25121 9.05204 6.37443 8.3011C6.33619 8.2858 6.29763 8.27038 6.25875 8.25483L3.40495 7.1133C2.45036 6.73149 1.67721 6.42224 1.14647 6.14399C0.877865 6.00317 0.617654 5.84352 0.417007 5.65106C0.210848 5.45332 0 5.15342 0 4.75C0 4.34658 0.210848 4.04668 0.417007 3.84894C0.617654 3.65648 0.877864 3.49683 1.14647 3.35601C1.67721 3.07776 2.45037 2.76851 3.40496 2.38669L6.25875 1.24517C6.29763 1.22962 6.33618 1.2142 6.37442 1.1989ZM1.24896 8.19005L1.25261 8.19324C1.25702 8.19705 1.26522 8.20409 1.27722 8.21411C1.30123 8.23415 1.34042 8.26613 1.39479 8.30814C1.50354 8.39218 1.67289 8.5163 1.9028 8.6654C2.36265 8.96363 3.06419 9.36145 4.00737 9.73872L6.81584 10.8621C8.84067 11.672 9.68959 12 10.75 12C11.8104 12 12.6593 11.672 14.6842 10.8621L17.4926 9.73872C18.4358 9.36145 19.1374 8.96363 19.5972 8.6654C19.8271 8.5163 19.9965 8.39218 20.1052 8.30814C20.1596 8.26613 20.1988 8.23415 20.2228 8.21411C20.2348 8.20409 20.243 8.19705 20.2474 8.19324L20.2495 8.19145C20.25 8.19101 20.2506 8.19046 20.2511 8.19002C20.5595 7.91523 21.0323 7.94148 21.3083 8.24919C21.5849 8.55752 21.5591 9.03169 21.2508 9.30829L20.75 8.75C21.2508 9.30829 21.251 9.30814 21.2508 9.30829L21.2494 9.30953L21.2477 9.31109L21.243 9.31519L21.2293 9.32715C21.2182 9.33678 21.2032 9.34965 21.1841 9.36554C21.1461 9.39731 21.0922 9.44113 21.0224 9.49503C20.8829 9.60283 20.6799 9.75104 20.4134 9.92391C19.8803 10.2696 19.0924 10.7144 18.0497 11.1314L15.2412 12.2548C15.2024 12.2704 15.1638 12.2858 15.1256 12.3011C13.2488 13.052 12.1292 13.5 10.75 13.5C9.37077 13.5 8.25121 13.052 6.37443 12.3011C6.33619 12.2858 6.29763 12.2704 6.25875 12.2548L3.45029 11.1314C2.40759 10.7144 1.61971 10.2696 1.08662 9.92391C0.820055 9.75104 0.617052 9.60283 0.477567 9.49503C0.407816 9.44113 0.353918 9.39731 0.315866 9.36554C0.296838 9.34965 0.281769 9.33678 0.270657 9.32715L0.256955 9.31519L0.252329 9.31109L0.250572 9.30953L0.249497 9.30857C0.249339 9.30842 0.249185 9.30829 0.75 8.75L0.249497 9.30857C-0.0588365 9.03197 -0.0848795 8.55752 0.191713 8.24919C0.467751 7.94147 0.940581 7.91523 1.24896 8.19005ZM20.2496 12.1914C20.2501 12.1909 20.2506 12.1905 20.2511 12.19C20.5595 11.9152 21.0323 11.9415 21.3083 12.2492C21.5849 12.5575 21.5591 13.0317 21.2508 13.3083L20.75 12.75C21.2508 13.3083 21.251 13.3081 21.2508 13.3083L21.2494 13.3095L21.2477 13.3111L21.243 13.3152L21.2293 13.3272C21.2182 13.3368 21.2032 13.3497 21.1841 13.3655C21.1461 13.3973 21.0922 13.4411 21.0224 13.495C20.8829 13.6028 20.6799 13.751 20.4134 13.9239C19.8803 14.2696 19.0924 14.7144 18.0497 15.1314L15.2412 16.2548C15.2024 16.2704 15.1638 16.2858 15.1256 16.3011C13.2488 17.052 12.1292 17.5 10.75 17.5C9.37077 17.5 8.25121 17.052 6.37443 16.3011C6.33619 16.2858 6.29763 16.2704 6.25875 16.2548L3.45029 15.1314C2.40759 14.7144 1.61971 14.2696 1.08662 13.9239C0.820055 13.751 0.617052 13.6028 0.477567 13.495C0.407816 13.4411 0.353918 13.3973 0.315866 13.3655C0.296838 13.3497 0.281769 13.3368 0.270657 13.3272L0.256955 13.3152L0.252329 13.3111L0.250572 13.3095L0.249497 13.3086C0.249339 13.3084 0.249185 13.3083 0.75 12.75L0.249497 13.3086C-0.0588365 13.032 -0.0848795 12.5575 0.191713 12.2492C0.467736 11.9415 0.940531 11.9152 1.24891 12.19C1.24871 12.1898 1.24911 12.1902 1.24891 12.19C1.2491 12.1902 1.24987 12.1909 1.25006 12.191C1.24991 12.1909 1.25022 12.1912 1.25006 12.191L1.25261 12.1932C1.25702 12.1971 1.26522 12.2041 1.27722 12.2141C1.30123 12.2342 1.34042 12.2661 1.39479 12.3081C1.50354 12.3922 1.67289 12.5163 1.9028 12.6654C2.36265 12.9636 3.06419 13.3614 4.00737 13.7387L6.81584 14.8621C8.84067 15.672 9.68959 16 10.75 16C11.8104 16 12.6593 15.672 14.6842 14.8621L17.4926 13.7387C18.4358 13.3614 19.1374 12.9636 19.5972 12.6654C19.8271 12.5163 19.9965 12.3922 20.1052 12.3081C20.1596 12.2661 20.1988 12.2342 20.2228 12.2141C20.2348 12.2041 20.243 12.1971 20.2474 12.1932L20.2496 12.1914Z" fill="currentColor"/>
+          </svg>
+        </span>
+        Каталог товаров
+      </a>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__copy">© 2004 — 2025 ООО «Оегион-Металл». Все права защищены.</div>
+      <ul class="footer__links list-reset">
+        <li class="footer__links-item">
+          <a class="footer__link" href="#">Пользовательское соглашение</a>
+        </li>
+        <li class="footer__links-item">
+          <a class="footer__link" href="#">Политика конфиденциальности</a>
+        </li>
+        <li class="footer__links-item">
+          <a class="footer__link" href="#">Согласиe на обработку персональных данных</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+  </div>
+
+  <script src="js/app.min.js?_v=20260523080433"></script>
+</body>
+
+</html>

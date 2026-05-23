@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" href="img/favicons/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="img/favicons/favicon.svg">
+  <link rel="shortcut icon" href="img/favicons/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="&#x420;&#x435;&#x433;&#x438;&#x43E;&#x43D;&#x41C;&#x435;&#x442;&#x430;&#x43B;&#x43B;">
+
+  <title>Регион Металл</title>
+  <style>
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+    }
+
+    .rootpage {
+      /* background-image: linear-gradient(90deg, #243746, #282828); */
+      background-image: linear-gradient(135deg, #094b81 0%, rgba(0, 0, 0, 0) 100%);
+      padding: 40px;
+      min-height: 100%;
+      color: #fff;
+    }
+
+    .rootpage__title {
+      margin-bottom: 20px;
+    }
+
+    .rootpage__label {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 15px;
+    }
+
+    .rootpage__list {
+      margin: 0;
+      padding: 0;
+      list-style-position: inside;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .rootpage__item {}
+
+    .rootpage__link {
+      text-decoration: none;
+      color: inherit;
+      font-weight: 500;
+      font-size: 18px;
+    }
+
+    .rootpage__link:visited {
+      color: #858585;
+      text-decoration: underline;
+    }
+
+    @media (any-hover: hover) {
+      .rootpage__link:hover {
+        text-decoration: underline;
+      }
+    }
+
+    @media(max-width: 767px) {
+      .rootpage {
+        padding: 15px;
+      }
+
+      .rootpage__title {
+        font-size: 26px;
+      }
+
+      .rootpage__list {
+        gap: 10px;
+      }
+
+      .rootpage__link {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="rootpage">
+    <div class="rootpage__body">
+      <h1 class="rootpage__title">Вёрстка «Регион Металл»</h1>
+      <p class="rootpage__label">
+        Готовые страницы:
+      </p>
+      <ol class="rootpage__list">
+        <li class="rootpage__item"><a class="rootpage__link" href="home.html" target="_blank">Главная</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="catalog.html" target="_blank">Каталог</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="catalog-category.html" target="_blank">Каталог
+            категория</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="product-page.html" target="_blank">Страница
+            товара</a></li>
+      </ol>
+    </div>
+  </div>
+</body>
+
+</html>
